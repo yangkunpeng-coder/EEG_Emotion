@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="356" viewBox="0 0 1120 356" role="img" aria-labelledby="table-title table-desc">
+<title id="table-title">项目核心依赖历史版本</title>
+<desc id="table-desc">项目核心依赖历史版本</desc>
+<rect x="0" y="2" width="1120" height="62" fill="#f3f4f6"/>
+<line x1="0" y1="1.5" x2="1120" y2="1.5" stroke="#4b5563" stroke-width="3"/>
+<text x="18" y="38" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="17" font-weight="650" fill="#24292f"><tspan x="18" y="38">核心依赖</tspan></text>
+<text x="930" y="38" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="17" font-weight="650" fill="#24292f"><tspan x="930" y="38">历史版本</tspan></text>
+<line x1="0" y1="64" x2="1120" y2="64" stroke="#6b7280" stroke-width="1.4"/>
+<text x="18" y="98" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="600" fill="#24292f"><tspan x="18" y="98">PyTorch</tspan></text>
+<text x="930" y="98" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="930" y="98">1.12.1</tspan></text>
+<line x1="0" y1="122" x2="1120" y2="122" stroke="#d1d5db" stroke-width="1"/>
+<text x="18" y="156" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="600" fill="#24292f"><tspan x="18" y="156">PyTorch Geometric</tspan></text>
+<text x="930" y="156" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="930" y="156">2.2.0</tspan></text>
+<line x1="0" y1="180" x2="1120" y2="180" stroke="#d1d5db" stroke-width="1"/>
+<text x="18" y="214" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="600" fill="#24292f"><tspan x="18" y="214">NumPy</tspan></text>
+<text x="930" y="214" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="930" y="214">1.21.6</tspan></text>
+<line x1="0" y1="238" x2="1120" y2="238" stroke="#d1d5db" stroke-width="1"/>
+<text x="18" y="272" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="600" fill="#24292f"><tspan x="18" y="272">SciPy</tspan></text>
+<text x="930" y="272" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="930" y="272">1.7.3</tspan></text>
+<line x1="0" y1="296" x2="1120" y2="296" stroke="#d1d5db" stroke-width="1"/>
+<text x="18" y="330" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="600" fill="#24292f"><tspan x="18" y="330">pandas</tspan></text>
+<text x="930" y="330" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="930" y="330">1.3.5</tspan></text>
+<line x1="0" y1="354.5" x2="1120" y2="354.5" stroke="#4b5563" stroke-width="3"/>
+</svg>

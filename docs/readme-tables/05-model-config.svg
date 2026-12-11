@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="414" viewBox="0 0 1120 414" role="img" aria-labelledby="table-title table-desc">
+<title id="table-title">六种 EEG 图学习模型配置对照</title>
+<desc id="table-desc">六种 EEG 图学习模型配置对照</desc>
+<rect x="0" y="2" width="1120" height="62" fill="#f3f4f6"/>
+<line x1="0" y1="1.5" x2="1120" y2="1.5" stroke="#4b5563" stroke-width="3"/>
+<text x="18" y="38" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="17" font-weight="650" fill="#24292f"><tspan x="18" y="38">模型</tspan></text>
+<text x="360" y="38" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="17" font-weight="650" fill="#24292f"><tspan x="360" y="38">图卷积层 / 块数</tspan></text>
+<text x="560" y="38" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="17" font-weight="650" fill="#24292f"><tspan x="560" y="38">隐藏维度</tspan></text>
+<text x="800" y="38" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="17" font-weight="650" fill="#24292f"><tspan x="800" y="38">特殊配置</tspan></text>
+<text x="1035" y="38" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="17" font-weight="650" fill="#24292f"><tspan x="1035" y="38">Epoch</tspan></text>
+<line x1="0" y1="64" x2="1120" y2="64" stroke="#6b7280" stroke-width="1.4"/>
+<text x="18" y="98" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="600" fill="#24292f"><tspan x="18" y="98">GCN</tspan></text>
+<text x="360" y="98" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="360" y="98">10</tspan></text>
+<text x="560" y="98" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="560" y="98">32</tspan></text>
+<text x="800" y="98" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="800" y="98">—</tspan></text>
+<text x="1035" y="98" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="1035" y="98">100</tspan></text>
+<line x1="0" y1="122" x2="1120" y2="122" stroke="#d1d5db" stroke-width="1"/>
+<text x="18" y="156" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="600" fill="#24292f"><tspan x="18" y="156">GAT</tspan></text>
+<text x="360" y="156" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="360" y="156">3</tspan></text>
+<text x="560" y="156" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="560" y="156">16</tspan></text>
+<text x="800" y="156" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="800" y="156">2 Heads</tspan></text>
+<text x="1035" y="156" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="1035" y="156">100</tspan></text>
+<line x1="0" y1="180" x2="1120" y2="180" stroke="#d1d5db" stroke-width="1"/>
+<text x="18" y="214" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="600" fill="#24292f"><tspan x="18" y="214">SGC</tspan></text>
+<text x="360" y="214" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="360" y="214">4</tspan></text>
+<text x="560" y="214" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="560" y="214">16</tspan></text>
+<text x="800" y="214" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="800" y="214">—</tspan></text>
+<text x="1035" y="214" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="1035" y="214">20</tspan></text>
+<line x1="0" y1="238" x2="1120" y2="238" stroke="#d1d5db" stroke-width="1"/>
+<text x="18" y="272" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="600" fill="#24292f"><tspan x="18" y="272">TransformerConv</tspan></text>
+<text x="360" y="272" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="360" y="272">2</tspan></text>
+<text x="560" y="272" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="560" y="272">16</tspan></text>
+<text x="800" y="272" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="800" y="272">2 Heads</tspan></text>
+<text x="1035" y="272" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="1035" y="272">100</tspan></text>
+<line x1="0" y1="296" x2="1120" y2="296" stroke="#d1d5db" stroke-width="1"/>
+<text x="18" y="330" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="600" fill="#24292f"><tspan x="18" y="330">RGNN</tspan></text>
+<text x="360" y="330" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="360" y="330">30</tspan></text>
+<text x="560" y="330" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="560" y="330">16</tspan></text>
+<text x="800" y="330" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="800" y="330">K = 5</tspan></text>
+<text x="1035" y="330" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="1035" y="330">50</tspan></text>
+<line x1="0" y1="354" x2="1120" y2="354" stroke="#d1d5db" stroke-width="1"/>
+<text x="18" y="388" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="600" fill="#24292f"><tspan x="18" y="388">DeepGCNs</tspan></text>
+<text x="360" y="388" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="360" y="388">1 + 3</tspan></text>
+<text x="560" y="388" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="560" y="388">16</tspan></text>
+<text x="800" y="388" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="800" y="388">Res+</tspan></text>
+<text x="1035" y="388" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="1035" y="388">50</tspan></text>
+<line x1="0" y1="412.5" x2="1120" y2="412.5" stroke="#4b5563" stroke-width="3"/>
+</svg>

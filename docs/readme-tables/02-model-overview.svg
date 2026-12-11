@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="600" viewBox="0 0 1120 600" role="img" aria-labelledby="table-title table-desc">
+<title id="table-title">六种 EEG 图学习模型与核心机制</title>
+<desc id="table-desc">六种 EEG 图学习模型与核心机制</desc>
+<rect x="0" y="2" width="1120" height="62" fill="#f3f4f6"/>
+<line x1="0" y1="1.5" x2="1120" y2="1.5" stroke="#4b5563" stroke-width="3"/>
+<text x="18" y="38" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="17" font-weight="650" fill="#24292f"><tspan x="18" y="38">模型名称</tspan></text>
+<text x="328" y="38" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="17" font-weight="650" fill="#24292f"><tspan x="328" y="38">核心机制</tspan></text>
+<line x1="0" y1="64" x2="1120" y2="64" stroke="#6b7280" stroke-width="1.4"/>
+<text x="18" y="90.5" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="600" fill="#24292f"><tspan x="18" y="90.5">图卷积网络</tspan><tspan x="18" dy="23">Graph Convolutional Network</tspan><tspan x="18" dy="23">GCN</tspan></text>
+<text x="328" y="113.5" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="328" y="113.5">基于归一化邻接关系聚合相邻通道特征，学习脑电图的空间结构表示。</tspan></text>
+<line x1="0" y1="153" x2="1120" y2="153" stroke="#d1d5db" stroke-width="1"/>
+<text x="18" y="179.5" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="600" fill="#24292f"><tspan x="18" y="179.5">图注意力网络</tspan><tspan x="18" dy="23">Graph Attention Network</tspan><tspan x="18" dy="23">GAT</tspan></text>
+<text x="328" y="202.5" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="328" y="202.5">利用多头图注意力学习邻接节点的特征聚合权重。</tspan></text>
+<line x1="0" y1="242" x2="1120" y2="242" stroke="#d1d5db" stroke-width="1"/>
+<text x="18" y="268.5" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="600" fill="#24292f"><tspan x="18" y="268.5">简化图卷积</tspan><tspan x="18" dy="23">Simplifying Graph Convolution</tspan><tspan x="18" dy="23">SGC</tspan></text>
+<text x="328" y="291.5" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="328" y="291.5">采用 SGConv 算子构建简化图传播与特征变换模型。</tspan></text>
+<line x1="0" y1="331" x2="1120" y2="331" stroke="#d1d5db" stroke-width="1"/>
+<text x="18" y="357.5" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="600" fill="#24292f"><tspan x="18" y="357.5">图 Transformer 卷积</tspan><tspan x="18" dy="23">Graph Transformer Convolution</tspan><tspan x="18" dy="23">TransformerConv</tspan></text>
+<text x="328" y="380.5" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="328" y="380.5">采用查询、键和值的图注意力机制进行邻接节点的信息交互。</tspan></text>
+<line x1="0" y1="420" x2="1120" y2="420" stroke="#d1d5db" stroke-width="1"/>
+<text x="18" y="446.5" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="600" fill="#24292f"><tspan x="18" y="446.5">正则化图神经网络</tspan><tspan x="18" dy="23">Regularized Graph Neural Network</tspan><tspan x="18" dy="23">RGNN</tspan></text>
+<text x="328" y="469.5" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="328" y="469.5">参考 EEG 情绪识别 RGNN 方法，实现支持有符号边权的 RSGConv 与可学习对称边权接口。</tspan></text>
+<line x1="0" y1="509" x2="1120" y2="509" stroke="#d1d5db" stroke-width="1"/>
+<text x="18" y="535.5" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="600" fill="#24292f"><tspan x="18" y="535.5">深层残差图卷积网络</tspan><tspan x="18" dy="23">Deep Graph Convolutional Networks</tspan><tspan x="18" dy="23">DeepGCNs</tspan></text>
+<text x="328" y="558.5" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="400" fill="#24292f"><tspan x="328" y="558.5">采用 Res+ 残差图卷积块、批归一化和 Dropout，探索深层图表示及跨受试者学习。</tspan></text>
+<line x1="0" y1="598.5" x2="1120" y2="598.5" stroke="#4b5563" stroke-width="3"/>
+</svg>

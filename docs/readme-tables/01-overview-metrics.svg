@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="124" viewBox="0 0 1120 124" role="img" aria-labelledby="table-title table-desc">
+<title id="table-title">EEG 项目核心指标</title>
+<desc id="table-desc">62 个 EEG 通道、5 个频带特征、6 种模型实现、3 类情绪。</desc>
+<rect x="0" y="2" width="1120" height="62" fill="#f3f4f6"/>
+<line x1="0" y1="1.5" x2="1120" y2="1.5" stroke="#4b5563" stroke-width="3"/>
+<text x="140" y="38" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="17" font-weight="650" fill="#24292f"><tspan x="140" y="38">EEG 通道</tspan></text>
+<text x="420" y="38" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="17" font-weight="650" fill="#24292f"><tspan x="420" y="38">频带特征</tspan></text>
+<text x="700" y="38" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="17" font-weight="650" fill="#24292f"><tspan x="700" y="38">模型实现</tspan></text>
+<text x="980" y="38" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="17" font-weight="650" fill="#24292f"><tspan x="980" y="38">情绪类别</tspan></text>
+<line x1="0" y1="64" x2="1120" y2="64" stroke="#6b7280" stroke-width="1.4"/>
+<text x="140" y="98" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="21" font-weight="600" fill="#24292f"><tspan x="140" y="98">62</tspan></text>
+<text x="420" y="98" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="21" font-weight="600" fill="#24292f"><tspan x="420" y="98">5</tspan></text>
+<text x="700" y="98" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="21" font-weight="600" fill="#24292f"><tspan x="700" y="98">6</tspan></text>
+<text x="980" y="98" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="21" font-weight="600" fill="#24292f"><tspan x="980" y="98">3</tspan></text>
+<line x1="0" y1="122.5" x2="1120" y2="122.5" stroke="#4b5563" stroke-width="3"/>
+</svg>

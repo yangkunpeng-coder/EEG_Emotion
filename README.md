@@ -17,10 +17,18 @@ Research Project · 2023
 
 </div>
 
+<div align="center">
+  <img src="docs/readme-tables/01-overview-metrics.svg" alt="EEG 项目核心指标" width="100%" />
+</div>
+
+<details>
+<summary><strong>查看原始表格（可复制）</strong></summary>
+
 | EEG 通道 | 频带特征 | 模型实现 | 情绪类别 |
 | :---: | :---: | :---: | :---: |
 | **62** | **5** | **6** | **3** |
 
+</details>
 ## 项目概述
 
 EEG_Emotion 是一个于 2023 年开展的脑电情绪识别研究项目，探索图神经网络在多通道 EEG 信号分析与情绪分类中的应用。
@@ -32,6 +40,13 @@ EEG_Emotion 是一个于 2023 年开展的脑电情绪识别研究项目，探�
 ## 算法速览
 
 六种模型统一面向图级三分类任务。点击英文缩写可查看对应源码。
+
+<div align="center">
+  <img src="docs/readme-tables/02-model-overview.svg" alt="六种 EEG 图学习模型与核心机制" width="100%" />
+</div>
+
+<details>
+<summary><strong>查看算法表格原始内容（含源码链接）</strong></summary>
 
 <table>
   <thead>
@@ -65,6 +80,8 @@ EEG_Emotion 是一个于 2023 年开展的脑电情绪识别研究项目，探�
   </tbody>
 </table>
 
+</details>
+
 ## EEG 图结构建模
 
 ### 1. 脑电特征表示
@@ -77,6 +94,13 @@ $$
 
 其中 $V$ 是 EEG 通道节点集合，$E$ 是通道连接集合，$X$ 为节点特征矩阵，$A$ 为邻接矩阵。
 
+<div align="center">
+  <img src="docs/readme-tables/03-graph-data.svg" alt="EEG 图数据表示" width="100%" />
+</div>
+
+<details>
+<summary><strong>查看原始表格（可复制）</strong></summary>
+
 | 数据表示 | 维度 / 内容 |
 | --- | :---: |
 | 节点数量 | 62 |
@@ -86,11 +110,19 @@ $$
 | 邻接矩阵 | 62 × 62 |
 | 情绪类别 | 3 |
 
+</details>
 项目直接读取 SEED MATLAB 文件中的 `de_LDS1` 至 `de_LDS15` 特征，将多个试次中的样本组织为 `(samples, 62, 5)` 的节点特征数组，并按试次分配情绪标签。这里使用的是数据集已提取的 DE 特征，而非从原始 EEG 波形重新计算差分熵。
 
 源码：[MATLAB 数据读取](utils/load_m_data.py) · [图特征构建](data_process/feature_x.py)
 
 ### 2. 图拓扑与边权设计
+
+<div align="center">
+  <img src="docs/readme-tables/04-topology-methods.svg" alt="图拓扑与边权构造方法" width="100%" />
+</div>
+
+<details>
+<summary><strong>查看原始表格（可复制）</strong></summary>
 
 | 构造方法 | 核心思想 | 实现 |
 | --- | --- | --- |
@@ -99,6 +131,7 @@ $$
 | **距离衰减边权**<br><sub>DGCNN-style Weight</sub> | 参考动态 GCN 研究中的距离衰减与距离门限，构造候选边权矩阵。 | [边权函数](data_process/edge_weight.py) |
 | **跨半球关系边权**<br><sub>RGNN-style Weight</sub> | 参考 RGNN 的距离关系与跨半球对称通道先验，构造有符号边权。 | [边权函数](data_process/edge_weight.py) |
 
+</details>
 默认数据加载流程使用预先保存的局部 `edge_index`。其他边权构造函数作为独立研究实现提供，并非所有模型默认使用的配置。
 
 ### 3. 图数据封装与图级分类
@@ -121,8 +154,12 @@ $$
 
 **DeepGCNs：** 使用一层初始 GCNConv 与三个 Res+ 残差块，结合 BatchNorm、ReLU 和 Dropout，建立深层图分类模型，并按受试者组织数据开展两种实验设置。
 
+<div align="center">
+  <img src="docs/readme-tables/05-model-config.svg" alt="六种 EEG 图学习模型配置对照" width="100%" />
+</div>
+
 <details>
-<summary><strong>查看模型配置对照</strong></summary>
+<summary><strong>查看模型配置原始表格（可复制）</strong></summary>
 
 | 模型 | 图卷积层 / 块数 | 隐藏维度 | 特殊配置 | Epoch |
 | :--- | :---: | :---: | :---: | :---: |
@@ -133,13 +170,20 @@ $$
 | RGNN | 30 | 16 | K = 5 | 50 |
 | DeepGCNs | 1 + 3 | 16 | Res+ | 50 |
 
-以上为各脚本中的默认配置或训练轮数上限。所有模型默认学习率为 0.01、Batch Size 为 16，采用 Adam 优化器及交叉熵损失。隐藏维度指配置中的 `hidden_channels`，多头模型拼接后的实际维度与之有所不同。
-
 </details>
+
+以上为各脚本中的默认配置或训练轮数上限。所有模型默认学习率为 0.01、Batch Size 为 16，采用 Adam 优化器及交叉熵损失。隐藏维度指配置中的 `hidden_channels`，多头模型拼接后的实际维度与之有所不同。
 
 ## SEED 数据集
 
 SEED（SJTU Emotion EEG Dataset）是上海交通大学提供的脑电情绪研究数据集。项目使用其已提取的差分熵特征，数据规格为 15 名受试者、62 个脑电通道与三类情绪。
+
+<div align="center">
+  <img src="docs/readme-tables/06-emotion-labels.svg" alt="SEED 情绪类别与标签映射" width="100%" />
+</div>
+
+<details>
+<summary><strong>查看原始表格（可复制）</strong></summary>
 
 | 情绪类别 | 原始标签 | 分类索引 |
 | --- | :---: | :---: |
@@ -147,6 +191,7 @@ SEED（SJTU Emotion EEG Dataset）是上海交通大学提供的脑电情绪研�
 | Neutral · 中性 | 0 | 1 |
 | Positive · 积极 | 1 | 2 |
 
+</details>
 数据加载时使用 `label + 1` 将原始标签映射到分类索引。
 
 数据集获取及使用条件请参考 [SEED 官方网站](https://bcmi.sjtu.edu.cn/home/seed/seed.html)。仓库不包含原始数据或已处理数据文件。
@@ -157,11 +202,19 @@ SEED（SJTU Emotion EEG Dataset）是上海交通大学提供的脑电情绪研�
 
 [DeepGCNs 实验脚本](model/EEG_DeepGCNs.py) 按受试者 ID 汇总已处理的 EEG 数据，分别构建以下两类训练评价流程：
 
+<div align="center">
+  <img src="docs/readme-tables/07-experiment-design.svg" alt="受试者依赖与受试者独立实验设计" width="100%" />
+</div>
+
+<details>
+<summary><strong>查看原始表格（可复制）</strong></summary>
+
 | 实验设置 | 训练集 | 测试集 | 研究目标 |
 | --- | --- | --- | --- |
 | **Subject-Dependent**<br><sub>受试者依赖</sub> | 同一受试者随机 80% 样本 | 该受试者剩余 20% 样本 | 个体内情绪分类 |
 | **Subject-Independent**<br><sub>受试者独立 · LOSO</sub> | 其余 14 名受试者的数据 | 留出的 1 名受试者的数据 | 跨受试者泛化 |
 
+</details>
 受试者独立设置依次留出 15 名受试者中的一名，构成 Leave-One-Subject-Out（LOSO）实验设计。其余五种模型提供基于示例 SEED 文件的独立训练脚本。
 
 ### 评价方式
@@ -180,6 +233,13 @@ $$
 
 项目于 2023 年实现，建议在独立的、与历史版本兼容的 Python 环境中准备依赖。
 
+<div align="center">
+  <img src="docs/readme-tables/08-dependencies.svg" alt="项目核心依赖历史版本" width="100%" />
+</div>
+
+<details>
+<summary><strong>查看原始表格（可复制）</strong></summary>
+
 | 核心依赖 | 历史版本 |
 | --- | :---: |
 | PyTorch | 1.12.1 |
@@ -188,6 +248,7 @@ $$
 | SciPy | 1.7.3 |
 | pandas | 1.3.5 |
 
+</details>
 完整历史依赖记录见 [requirements.txt](requirements.txt)。请根据本机操作系统、Python 版本及 CPU / CUDA 环境选择兼容的 PyTorch、PyG 及相关扩展包。历史清单包含原环境的本地安装路径，宜作为版本参考而非通用的一键安装脚本。
 
 ### 2. 数据准备
@@ -237,6 +298,13 @@ PYTHONPATH=.. python EEG_GCN.py
 
 ## 项目结构
 
+<div align="center">
+  <img src="docs/readme-tables/09-project-structure.svg" alt="EEG Emotion 项目结构" width="100%" />
+</div>
+
+<details>
+<summary><strong>查看原始表格（可复制）</strong></summary>
+
 | 路径 | 职责 |
 | --- | --- |
 | [data_process/](data_process/) | 脑电特征组织、边索引与边权构造、图数据封装 |
@@ -244,6 +312,7 @@ PYTHONPATH=.. python EEG_GCN.py
 | [utils/](utils/) | MATLAB 数据读取、通道索引和局部连接矩阵 |
 | [requirements.txt](requirements.txt) | 2023 年历史环境依赖记录 |
 
+</details>
 ## 技术文章与参考文献
 
 - [个人技术博客：EEG 与图神经网络相关解析](https://blog.csdn.net/KPer_Yang/article/details/129172252)
